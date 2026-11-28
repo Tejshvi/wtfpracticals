@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Secure Bank Ltd.</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f1f5f9;
+            margin: 0;
+        }
+
+        header {
+            background-color: #123b68;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            width: 85%;
+            margin: 20px auto;
+        }
+
+        .box {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+
+        h2 {
+            color: #123b68;
+        }
+
+        input, select {
+            padding: 10px;
+            margin: 8px 0;
+            width: 90%;
+        }
+
+        button {
+            background-color: #1769aa;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background-color: #0d4f85;
+        }
+
+        .result {
+            margin-top: 15px;
+            padding: 10px;
+            background-color: #eff6ff;
+            white-space: pre-line;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        th, td {
+            border: 1px solid #aaa;
+            padding: 8px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Secure Bank Ltd.</h1>
+    <p>Online Banking Utilities</p>
+</header>
+
+<div class="container">
+
+    <div class="box">
+        <h2>1. Loan Eligibility Checker</h2>
+
+        <label>Monthly Income (₹):</label>
+        <input type="number" id="income">
+
+        <label>Age:</label>
+        <input type="number" id="age">
+
+        <button onclick="checkEligibility()">Check Eligibility</button>
+
+        <div class="result" id="eligibilityResult"></div>
+    </div>
+
+    <div class="box">
+        <h2>2. EMI Calculator</h2>
+
+        <label>Loan Amount (₹):</label>
+        <input type="number" id="loanAmount">
+
+        <label>Annual Interest Rate (%):</label>
+        <input type="number" id="annualRate">
+
+        <label>Duration (Years):</label>
+        <input type="number" id="loanYears">
+
+        <button onclick="calculateEMI()">Calculate EMI</button>
+
+        <div class="result" id="emiResult"></div>
+    </div>
+
+    <div class="box">
+        <h2>3. Simple Interest Calculator</h2>
+
+        <label>Principal Amount (₹):</label>
+        <input type="number" id="principal">
+
+        <label>Interest Rate (%):</label>
+        <input type="number" id="interestRate">
+
+        <label>Time (Years):</label>
+        <input type="number" id="time">
+
+        <button onclick="calculateInterest()">Calculate Interest</button>
+
+        <div class="result" id="interestResult"></div>
+    </div>
+
+    <div class="box">
+        <h2>4. Account Summary</h2>
+
+        <label>Account Balance (₹):</label>
+        <input type="number" id="balance">
+
+        <label>Account Type:</label>
+        <select id="accountType">
+            <option value="savings">Savings</option>
+            <option value="current">Current</option>
+            <option value="salary">Salary</option>
+        </select>
+
+        <button onclick="accountSummary()">Show Summary</button>
+
+        <div class="result" id="accountResult"></div>
+    </div>
+
+    <div class="box">
+        <h2>5. Yearly Interest Table</h2>
+
+        <label>Principal Amount (₹):</label>
+        <input type="number" id="tablePrincipal">
+
+        <label>Interest Rate (%):</label>
+        <input type="number" id="tableRate">
+
+        <label>Number of Years:</label>
+        <input type="number" id="tableYears">
+
+        <button onclick="generateInterestTable()">Generate Table</button>
+
+        <div class="result" id="tableResult"></div>
+    </div>
+
+    <div class="box">
+        <h2>6. Banking Menu</h2>
+
+        <select id="bankOption">
+            <option value="1">View Bank Name</option>
+            <option value="2">View Minimum Balance</option>
+            <option value="3">View Account Types</option>
+            <option value="4">Exit</option>
+        </select>
+
+        <button onclick="showBankMenu()">Submit</button>
+
+        <div class="result" id="menuResult"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
