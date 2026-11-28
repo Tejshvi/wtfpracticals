@@ -1,0 +1,27 @@
+
+[
+    {
+        "destination": "Paris",
+        "duration": "5 Days / 4 Nights",
+        "price": 75000,
+        "description": "Experience the beauty of the Eiffel Tower, museums and romantic streets of Paris."
+    },
+    {
+        "destination": "Dubai",
+        "duration": "4 Days / 3 Nights",
+        "price": 55000,
+        "description": "Explore luxury shopping, desert safaris and the magnificent Burj Khalifa."
+    },
+    {
+        "destination": "Bali",
+        "duration": "6 Days / 5 Nights",
+        "price": 60000,
+        "description": "Enjoy tropical beaches, beautiful temples and peaceful island experiences."
+    },
+    {
+        "destination": "Switzerland",
+        "duration": "7 Days / 6 Nights",
+        "price": 120000,
+        "description": "Discover snowy mountains, scenic train journeys and beautiful Swiss villages."
+    }
+]

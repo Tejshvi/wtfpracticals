@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WanderGo Travels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">WanderGo <span>Travels</span></div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#offers">Offers</a>
+            <a href="#packages">Packages</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button id="themeBtn">🌙 Dark Mode</button>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">EXPLORE THE WORLD WITH US</p>
+            <h1>Your Journey,<br>Our Passion.</h1>
+            <p>Discover beautiful destinations and create memories
+               that last a lifetime.</p>
+            <a href="#packages" class="main-btn">Explore Packages</a>
+        </div>
+    </section>
+
+    <section class="offer-section" id="offers">
+        <h2>Special Travel Offers</h2>
+        <div class="offer-box">
+            <p id="offerText">Loading special offers...</p>
+        </div>
+    </section>
+
+    <section class="packages-section" id="packages">
+        <h2>Explore Our Tour Packages</h2>
+        <p class="section-description">
+            Choose your favourite destination and start your adventure.
+        </p>
+
+        <div id="loadingMessage">Loading travel packages...</div>
+        <div id="packageContainer" class="package-container"></div>
+        <p id="errorMessage"></p>
+    </section>
+
+    <section class="preference-section">
+        <h2>Personalize Your Journey</h2>
+        <p>Select a destination to save your travel preference.</p>
+
+        <select id="destinationSelect">
+            <option value="">Select Destination</option>
+            <option value="Paris">Paris</option>
+            <option value="Dubai">Dubai</option>
+            <option value="Bali">Bali</option>
+            <option value="Switzerland">Switzerland</option>
+        </select>
+
+        <button onclick="savePreference()">Save Preference</button>
+        <p id="preferenceMessage"></p>
+    </section>
+
+    <footer id="contact">
+        <h2>WanderGo Travels</h2>
+        <p>Explore More. Worry Less. Travel Better.</p>
+        <p>Email: info@wandergotravels.com</p>
+        <p>© 2026 WanderGo Travels Pvt. Ltd. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
