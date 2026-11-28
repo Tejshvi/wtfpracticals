@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShopEase Online Store</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: #f4f4f4;
+            color: #222;
+        }
+
+        header {
+            background-color: #243b55;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #141e30;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav button {
+            background-color: #141e30;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+
+        .container {
+            width: 85%;
+            margin: 25px auto;
+        }
+
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .product {
+            background-color: white;
+            padding: 15px;
+            width: 220px;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 2px 7px #ccc;
+        }
+
+        .product img {
+            width: 180px;
+            height: 130px;
+            object-fit: cover;
+        }
+
+        button {
+            background-color: #2874a6;
+            color: white;
+            border: none;
+            padding: 10px;
+            margin: 5px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        input {
+            padding: 10px;
+            margin: 8px 0;
+        }
+
+        .result {
+            background-color: white;
+            padding: 12px;
+            margin-top: 10px;
+            border-radius: 5px;
+        }
+
+        .dark {
+            background-color: #222;
+            color: white;
+        }
+
+        .dark .product,
+        .dark .result {
+            background-color: #444;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>ShopEase Online Store</h1>
+    <p>Your Shopping Destination</p>
+</header>
+
+<nav>
+    <button onclick="showHome()">Home</button>
+    <button onclick="showProducts()">Products</button>
+    <button onclick="changeTheme()">Change Theme</button>
+</nav>
+
+<div class="container">
+
+    <h2>Our Products</h2>
+
+    <div class="products">
+
+        <div class="product">
+            <img src="https://placehold.co/180x130?text=Shoes"
+                 alt="Shoes">
+            <h3>Sports Shoes</h3>
+            <p>Price: ₹1500</p>
+            <button onclick="addToCart('Sports Shoes')">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="product">
+            <img src="https://placehold.co/180x130?text=Watch"
+                 alt="Watch">
+            <h3>Wrist Watch</h3>
+            <p>Price: ₹2000</p>
+            <button onclick="addToCart('Wrist Watch')">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="product">
+            <img src="https://placehold.co/180x130?text=Bag"
+                 alt="Bag">
+            <h3>Travel Bag</h3>
+            <p>Price: ₹1200</p>
+            <button onclick="addToCart('Travel Bag')">
+                Add to Cart
+            </button>
+        </div>
+
+    </div>
+
+    <div class="result">
+        <h3>Shopping Cart</h3>
+        <p id="cartMessage">Your cart is empty.</p>
+        <p id="cartCount">Total Items: 0</p>
+    </div>
+
+    <hr>
+
+    <h2>Search Products</h2>
+
+    <input type="text" id="searchBox"
+           placeholder="Type product name">
+
+    <p id="searchMessage"></p>
+
+    <hr>
+
+    <h2>Product Image Preview</h2>
+
+    <select id="imageSelect">
+        <option value="shoes">Sports Shoes</option>
+        <option value="watch">Wrist Watch</option>
+        <option value="bag">Travel Bag</option>
+    </select>
+
+    <div class="result">
+        <img id="previewImage"
+             src="https://placehold.co/180x130?text=Shoes"
+             alt="Product Preview"
+             width="180">
+    </div>
+
+    <hr>
+
+    <h2>Add New Product</h2>
+
+    <form id="productForm">
+        <input type="text" id="productName"
+               placeholder="Enter product name" required>
+
+        <input type="number" id="productPrice"
+               placeholder="Enter price" min="1" required>
+
+        <button type="submit">Add Product</button>
+    </form>
+
+    <div id="newProducts" class="products"></div>
+
+    <hr>
+
+    <h2>DOM Operations</h2>
+
+    <button onclick="changeHeading()">Change Heading</button>
+    <button onclick="addMessage()">Add Message</button>
+    <button onclick="replaceMessage()">Replace Message</button>
+    <button onclick="removeMessage()">Remove Message</button>
+
+    <div id="messageArea" class="result">
+        Welcome to ShopEase!
+    </div>
+
+    <p id="eventMessage">Try clicking or moving your mouse here.</p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
